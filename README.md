@@ -1,4 +1,4 @@
-# YCompany E-Commerce Platform
+# E-Commerce Platform
 
 A modern, responsive e-commerce platform for luxury fashion brand YCompany.
 

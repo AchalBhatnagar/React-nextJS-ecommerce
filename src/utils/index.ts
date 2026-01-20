@@ -5,6 +5,14 @@
 // - Helper functions
 // - Constants
 
+
+import { clsx, type ClassValue } from "clsx";
+import { twMerge } from "tailwind-merge";
+
+export function cn(...inputs: ClassValue[]) {
+  return twMerge(clsx(inputs));
+}
+
 // Currency formatting
 export const formatCurrency = (amount: number, currency: string = 'USD'): string => {
   return new Intl.NumberFormat('en-US', {
@@ -228,3 +236,4 @@ export const getErrorMessage = (error: any): string => {
   if (error?.response?.data?.message) return error.response.data.message;
   return 'An unexpected error occurred';
 };
+

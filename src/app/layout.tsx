@@ -4,7 +4,7 @@ import { Providers } from './providers';
 import './globals.css';
 import { headers } from 'next/headers';
 import { ThemeScript } from '@/themes/theme-script';
-import { ThemeToggle } from '@/components/ui/themes/ThemeToggle';
+import { ThemeSwitcher } from '@/components/ui/ThemeSwitcher';
 
 const inter = Inter({
   subsets: ['latin'],
@@ -63,7 +63,7 @@ export default async function RootLayout({
                     </a>                    
                   </div>
                   {/* TODO: Add navigation menu items */}
-                  <ThemeToggle />
+                  <ThemeSwitcher/>
                 </div>
               </div>
             </nav>
