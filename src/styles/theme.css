@@ -1,43 +1,131 @@
 /* CSS Variables approach - no JS needed for styling! */
 
+:root {
+  /* Default light theme variables */
+  --background: 40 30% 97%;
+  --foreground: 25 30% 12%;
+  --card: 40 25% 95%;
+  --card-foreground: 25 30% 12%;
+  --popover: 40 25% 95%;
+  --popover-foreground: 25 30% 12%;
+  --primary: 25 45% 25%;
+  --primary-foreground: 40 30% 97%;
+  --secondary: 35 25% 88%;
+  --secondary-foreground: 25 30% 18%;
+  --muted: 35 20% 92%;
+  --muted-foreground: 25 15% 45%;
+  --accent: 145 25% 35%;
+  --accent-foreground: 40 30% 97%;
+  --destructive: 0 65% 50%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 35 20% 85%;
+  --input: 35 20% 85%;
+  --ring: 25 45% 25%;
+  --radius: 0.25rem;
+  --gradient-hero: linear-gradient(180deg, hsl(40 30% 97%) 0%, hsl(35 25% 93%) 100%);
+  --gradient-card: linear-gradient(180deg, hsl(40 25% 96%) 0%, hsl(38 22% 94%) 100%);
+  --gradient-accent: linear-gradient(135deg, hsl(25 45% 25%) 0%, hsl(25 40% 32%) 100%);
+  --shadow-sm: 0 1px 2px 0 hsl(25 30% 12% / 0.04);
+  --shadow-md: 0 4px 6px -1px hsl(25 30% 12% / 0.06), 0 2px 4px -2px hsl(25 30% 12% / 0.04);
+  --shadow-lg: 0 10px 15px -3px hsl(25 30% 12% / 0.08), 0 4px 6px -4px hsl(25 30% 12% / 0.04);
+  --shadow-xl: 0 20px 25px -5px hsl(25 30% 12% / 0.1), 0 8px 10px -6px hsl(25 30% 12% / 0.06);
+  --shadow-product: 0 12px 40px hsl(25 30% 12% / 0.1);
+}
+
+/* Global transitions for smooth theme changes */
+* {
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease !important;
+}
+
 [data-theme="light"] {
-    --color-bg: #f9fafb;
-    --color-surface: #ffffff;
-    --color-text: #111827;
-    --color-text-muted: #6b7280;
-    --color-primary: #0284c7;
-    --color-primary-hover: #0369a1;
-    --color-border: #e5e7eb;
-    --color-border-light: #f3f4f6;
-    --color-shadow: rgba(0, 0, 0, 0.05);
+  --color-bg: #f9fafb;
+  --color-surface: #ffffff;
+  --color-text: #111827;
+  --color-text-muted: #6b7280;
+  --color-primary: #0284c7;
+  --color-primary-hover: #0369a1;
+  --color-border: #e5e7eb;
+  --color-border-light: #f3f4f6;
+  --color-shadow: rgba(0, 0, 0, 0.05);
 }
 
 [data-theme="dark"] {
-    --color-bg: #111827;
-    --color-surface: #1f2937;
-    --color-text: #f9fafb;
-    --color-text-muted: #9ca3af;
-    --color-primary: #60a5fa;
-    --color-primary-hover: #3b82f6;
-    --color-border: #374151;
-    --color-border-light: #4b5563;
-    --color-shadow: rgba(0, 0, 0, 0.3);
+  --color-bg: #111827;
+  --color-surface: #1f2937;
+  --color-text: #f9fafb;
+  --color-text-muted: #9ca3af;
+  --color-primary: #60a5fa;
+  --color-primary-hover: #3b82f6;
+  --color-border: #374151;
+  --color-border-light: #4b5563;
+  --color-shadow: rgba(0, 0, 0, 0.3);
+  
+  /* Heritage Dark - Deep forest and leather tones */
+  --background: 25 20% 8%;
+  --foreground: 38 25% 92%;
+  --card: 25 18% 12%;
+  --card-foreground: 38 25% 92%;
+  --popover: 25 18% 12%;
+  --popover-foreground: 38 25% 92%;
+  --primary: 35 40% 65%;
+  --primary-foreground: 25 20% 8%;
+  --secondary: 25 15% 18%;
+  --secondary-foreground: 38 25% 88%;
+  --muted: 25 12% 16%;
+  --muted-foreground: 35 15% 55%;
+  --accent: 145 20% 45%;
+  --accent-foreground: 25 20% 8%;
+  --destructive: 0 60% 45%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 25 15% 20%;
+  --input: 25 15% 20%;
+  --ring: 35 40% 65%;
+  --gradient-hero: linear-gradient(180deg, hsl(25 20% 8%) 0%, hsl(25 18% 12%) 100%);
+  --gradient-card: linear-gradient(180deg, hsl(25 18% 14%) 0%, hsl(25 16% 12%) 100%);
+  --gradient-accent: linear-gradient(135deg, hsl(35 40% 65%) 0%, hsl(35 35% 55%) 100%);
+  --shadow-sm: 0 1px 2px 0 hsl(0 0% 0% / 0.25);
+  --shadow-md: 0 4px 6px -1px hsl(0 0% 0% / 0.35), 0 2px 4px -2px hsl(0 0% 0% / 0.25);
+  --shadow-lg: 0 10px 15px -3px hsl(0 0% 0% / 0.45), 0 4px 6px -4px hsl(0 0% 0% / 0.25);
+  --shadow-xl: 0 20px 25px -5px hsl(0 0% 0% / 0.55), 0 8px 10px -6px hsl(0 0% 0% / 0.35);
+  --shadow-product: 0 12px 40px hsl(0 0% 0% / 0.5);
 }
 
-[data-theme="luxury"] {
-    --color-bg: #1a1a2e;
-    --color-surface: #16213e;
-    --color-text: #f5f5f5;
-    --color-text-muted: #c4b5a0;
-    --color-primary: #ffd700;
-    --color-primary-hover: #ffed4e;
-    --color-border: #16213e;
-    --color-border-light: #0f3460;
-    --color-shadow: rgba(0, 0, 0, 0.4);
+[data-theme="ocean"] {
+  --color-bg: #1a1a2e;
+  --color-surface: #16213e;
+  --color-text: #f5f5f5;
+  --color-text-muted: #c4b5a0;
+  --color-primary: #ffd700;
+  --color-primary-hover: #ffed4e;
+  --color-border: #16213e;
+  --color-border-light: #0f3460;
+  --color-shadow: rgba(0, 0, 0, 0.4);
+  
+  /* Countryside Estate - Muted greens and stone */
+  --background: 45 15% 96%;
+  --foreground: 150 20% 15%;
+  --card: 45 12% 94%;
+  --card-foreground: 150 20% 15%;
+  --popover: 45 12% 94%;
+  --popover-foreground: 150 20% 15%;
+  --primary: 150 25% 30%;
+  --primary-foreground: 45 15% 96%;
+  --secondary: 45 15% 88%;
+  --secondary-foreground: 150 20% 20%;
+  --muted: 45 12% 90%;
+  --muted-foreground: 150 12% 45%;
+  --accent: 25 35% 45%;
+  --accent-foreground: 45 15% 96%;
+  --border: 45 12% 82%;
+  --input: 45 12% 82%;
+  --ring: 150 25% 30%;
+  --gradient-hero: linear-gradient(180deg, hsl(45 15% 96%) 0%, hsl(45 12% 92%) 100%);
+  --gradient-card: linear-gradient(180deg, hsl(45 12% 95%) 0%, hsl(45 10% 93%) 100%);
+  --gradient-accent: linear-gradient(135deg, hsl(150 25% 30%) 0%, hsl(150 22% 38%) 100%);
 }
 
 /* Default theme (light) */
-    /* :root {
+/* :root {
         --color-bg: #f9fafb;
         --color-surface: #ffffff;
         --color-text: #111827;
@@ -51,17 +139,17 @@
 
 /* Components use variables */
 body {
-    background-color: var(--color-bg);
-    color: var(--color-text);
-    transition: background-color 0.2s ease, color 0.2s ease;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  transition: background-color 0.2s ease, color 0.2s ease;
 }
 
 .button-primary {
-    background-color: var(--color-primary);
-    border: 1px solid var(--color-border);
-    color: var(--color-text);
+  background-color: var(--color-primary);
+  border: 1px solid var(--color-border);
+  color: var(--color-text);
 }
 
 .button-primary:hover {
-    background-color: var(--color-primary-hover);
+  background-color: var(--color-primary-hover);
 }

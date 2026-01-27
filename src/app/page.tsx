@@ -1,6 +1,7 @@
 import { Metadata } from 'next';
 import Link from 'next/link';
 import { getMockProducts, getMockOffers } from '@lib/mockData';
+import { Hero } from '@/components/Hero';
 
 export const metadata: Metadata = {
   title: 'Home - YCompany Luxury Fashion',
@@ -19,23 +20,7 @@ export default async function HomePage() {
 
   return (
     <div className="min-h-screen">
-      {/* TODO: Implement HeroSection component */}
-      <section className="relative h-96 bg-gradient-to-r from-primary-600 to-secondary-600">
-        <div className="absolute inset-0 bg-black bg-opacity-20"></div>
-        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-full flex items-center">
-          <div className="text-white">
-            <h1 className="text-4xl md:text-6xl font-bold mb-4">
-              Discover Luxury Fashion
-            </h1>
-            <p className="text-xl mb-8">
-              Experience the finest in luxury fashion with YCompany
-            </p>
-            <Link href="/products" className="btn-primary text-lg px-8 py-3 inline-block">
-              Shop Now
-            </Link>
-          </div>
-        </div>
-      </section>
+      <Hero />
 
       {/* TODO: Implement FeaturedProducts component */}
       <section className="py-16">

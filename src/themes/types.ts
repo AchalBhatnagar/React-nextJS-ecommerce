@@ -12,10 +12,4 @@ export interface Theme {
     };
   }
 
-  export type ThemeName = 'light' | 'dark' | 'luxury';
-
-  export interface ThemeContextType {
-    theme: ThemeName;
-    setTheme: (theme: ThemeName) => void;
-    themes: ThemeName[];
-  }
+  export type ThemeName = 'light' | 'dark' | 'ocean';
