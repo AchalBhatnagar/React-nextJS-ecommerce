@@ -79,7 +79,7 @@ export const useTheme = () => {
     
     // Use DOM theme for initial state (server-provided)
     const initialTheme = validThemes.includes(domTheme) ? domTheme : 'light';
-    // setThemeState(initialTheme);
+    setThemeState(initialTheme);
   }, []);
 
   const setTheme = (newTheme: ThemeName) => {
@@ -93,7 +93,7 @@ export const useTheme = () => {
     document.documentElement.offsetHeight;
     
     // Update React state
-    // setThemeState(newTheme);
+    setThemeState(newTheme);
     
     // Persist via server action (already called in ThemeToggle)
   };
